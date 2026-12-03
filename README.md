@@ -1,16 +1,32 @@
-## Hi there 👋
+```
+$ whoami
+0xGhxstFs0
+```
 
-<!--
-**0xGhxstFs0/0xGhxstFs0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mí
 
-Here are some ideas to get you started:
+Desarrollo en Python y bases de datos. Me interesan la automatización, las redes y las herramientas de escritorio. Estoy empezando a publicar mis proyectos personales aquí.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+
+| Área | Herramientas |
+| --- | --- |
+| Lenguajes | Python, SQL |
+| Bases de datos | MySQL |
+| Interfaces | Flet |
+| Control de versiones | Git, GitHub |
+
+## Proyectos
+
+| Proyecto | Descripción |
+| --- | --- |
+| [plantilla-gestion-laboratorio](https://github.com/0xGhxstFs0/plantilla-gestion-laboratorio) | Plantilla de escritorio para gestionar un laboratorio: prácticas, inventario, incidencias y residentes. Python, Flet y MySQL. |
+
+## Ahora mismo
+
+- Aprendiendo a trabajar con agentes de IA para organizar y acelerar mis proyectos.
+- Publicando más plantillas y herramientas pequeñas.
+
+```
+$ exit
+```
